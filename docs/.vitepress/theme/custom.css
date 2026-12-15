@@ -2,3 +2,8 @@
 .VPHome .VPHero {
   margin-top: 40px;
 }
+
+/* 隐藏滚动条 */
+html {
+  scrollbar-width: none;
+}

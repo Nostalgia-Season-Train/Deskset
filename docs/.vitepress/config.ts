@@ -16,7 +16,8 @@ export default defineConfig({
     nav: [
       { text: '下载', link: '/download' },
       { text: '用户手册', link: '/manual/what-is-deskset' },
-      { text: '开发者文档', link: '/develop/' },
+      { text: '开发文档', link: '/develop/' },
+      { text: '贡献指南', link: '/contribute/' },
       { text: '关于', link: '/about' }
     ],
 
@@ -34,9 +35,9 @@ export default defineConfig({
 
     sidebar: {
       '/manual/': [
-        { text: '简介', collapsed: false, items: [
+        { text: '介绍', collapsed: false, items: [
           { text: '什么是数字桌搭？', link: '/manual/what-is-deskset' },
-          { text: '入门指南', link: '/manual/get-started' }
+          { text: '快速开始', link: '/manual/get-started' }
         ]},
         { text: '部件', collapsed: false, items: [
           { text: '部件简介', link: '/manual/widget/widget-overview' },
@@ -73,7 +74,7 @@ export default defineConfig({
         ]}
       ],
       '/develop/': [
-        { text: '开始', collapsed: false, items: [
+        { text: '基础', collapsed: false, items: [
           { text: '开发概览', link: '/develop/' },
           { text: '环境搭建', link: '/develop/getting-started' }
         ]},
@@ -83,6 +84,14 @@ export default defineConfig({
         ]},
         { text: '插件开发', collapsed: false, items: [
           { text: '插件结构', link: '/develop/plugin-structure' }
+        ]}
+      ],
+      '/contribute/': [
+        { text: '基础', collapsed: false, items: [
+          { text: '贡献概览', link: '/contribute/' },
+          { text: '环境搭建' },
+          { text: '开发规范', link: '/contribute/develop-spec' },
+          { text: '设计规范', link: '/contribute/design-spec' }
         ]}
       ]
     }

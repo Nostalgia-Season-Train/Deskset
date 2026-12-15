@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 890" role="img" aria-labelledby="vs-title vs-desc" font-family="'MiSans VF', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <!-- 基础设施层 -->
+  <rect x="40" y="40" width="1160" height="180" rx="18" fill="#4D8BFF"/>
+  <text x="80" y="102" font-size="44" font-weight="700" fill="#FFFFFF">基础设施层</text>
+
+  <!-- 表现层 -->
+  <rect x="40" y="250" width="1160" height="180" rx="18" fill="#12C46E"/>
+  <text x="80" y="312" font-size="44" font-weight="700" fill="#FFFFFF">表现层</text>
+
+  <!-- 应用层 -->
+  <rect x="40" y="460" width="1160" height="180" rx="18" fill="#FFC21F"/>
+  <text x="80" y="522" font-size="44" font-weight="700" fill="#FFFFFF">应用层</text>
+
+  <!-- 领域层 -->
+  <rect x="40" y="670" width="1160" height="180" rx="18" fill="#F05555"/>
+  <text x="80" y="732" font-size="44" font-weight="700" fill="#FFFFFF">领域层</text>
+
+  <!-- 支撑域、核心域和共享域 -->
+  <g fill="#6B7A90">
+    <rect x="720" y="20" width="130" height="850" rx="8"/>
+    <rect x="882" y="20" width="130" height="850" rx="8"/>
+    <rect x="1044" y="20" width="130" height="850" rx="8"/>
+  </g>
+
+  <g fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">
+    <text x="758" y="104">支</text>
+    <text x="758" y="140">撑</text>
+    <text x="758" y="176">域</text>
+    <text x="920" y="104">核</text>
+    <text x="920" y="140">心</text>
+    <text x="920" y="176">域</text>
+    <text x="1082" y="104">共</text>
+    <text x="1082" y="140">享</text>
+    <text x="1082" y="176">域</text>
+  </g>
+
+  <!-- 共享域中的库 -->
+  <g fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="6 5">
+    <rect x="1056" y="496" width="88" height="108" rx="12"/>
+    <rect x="1056" y="286" width="88" height="108" rx="12"/>
+    <rect x="1056" y="706" width="88" height="108" rx="12"/>
+  </g>
+  <g fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">
+    <text x="1100" y="532">通</text>
+    <text x="1100" y="558">用</text>
+    <text x="1100" y="584">库</text>
+    <text x="1100" y="322">界</text>
+    <text x="1100" y="348">面</text>
+    <text x="1100" y="374">库</text>
+    <text x="1100" y="742">工</text>
+    <text x="1100" y="768">具</text>
+    <text x="1100" y="794">库</text>
+  </g>
+
+  <!-- 导入关系 -->
+  <g stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="2" stroke-dasharray="7 6" fill="none">
+    <line x1="1056" y1="550" x2="748" y2="550"/>
+    <line x1="1056" y1="340" x2="748" y2="340"/>
+    <line x1="1100" y1="706" x2="1100" y2="612"/>
+    <path d="M1144 760 H1160 V340 H1144"/>
+    <line x1="1056" y1="760" x2="748" y2="760"/>
+  </g>
+  <g fill="#FFFFFF" fill-opacity="0.85">
+    <path d="M748 542 L732 550 L748 558 Z"/>
+    <path d="M748 332 L732 340 L748 348 Z"/>
+    <path d="M1093 612 L1100 604 L1107 612 Z"/>
+    <path d="M1152 333 L1144 340 L1152 347 Z"/>
+    <path d="M748 752 L732 760 L748 768 Z"/>
+  </g>
+</svg>
