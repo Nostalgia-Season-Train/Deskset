@@ -12,11 +12,25 @@
 
 ### 子包
 
-子包是在 packages 目录下的文件夹，每个子包都有一个 `package.json` 配置文件，用于定义子包的元数据、依赖库和开发脚本。
+子包是在 packages 目录、cli 目录和 apps 目录下的文件夹，每个子包都有一个 `package.json` 配置文件，用于定义子包的基本信息、依赖项和脚本。
+
+一个子包的结构：
+
+```text
+名称/
+├── src/
+├── index.ts
+├── package.json
+└── README.md
+```
+
+一个子包配置文件的字段：
 
 ```yaml
 # 基本信息
-name: @deskset/<子包名称>
+name: @deskset/<名称>  # 除 @deskset 外，不应包含任何目录前缀，方便在目录间迁移
+author: <作者>
+version: <版本>
 private: true
 type: module
 # 脚本
