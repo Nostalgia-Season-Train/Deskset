@@ -1,10 +1,14 @@
 {
   "name": "@deskset/deskbeauty",
+  "author": "Nostalgia-Season-Train",
+  "version": "0.0.0",
   "private": true,
   "type": "module",
   "dependencies": {
-    "@deskset/shared": "*",
-    "vue": "*"
+    "@deskset/utils": "workspace:*"
+  },
+  "peerDependencies": {
+    "vue": "catalog:"
   },
   "exports": {
     ".": "./index.ts"

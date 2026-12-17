@@ -1,0 +1,13 @@
+{
+  "name": "@deskset/utils",
+  "author": "Nostalgia-Season-Train",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./document": "./document.ts",
+    "./empty": "./empty.ts",
+    "./error": "./error.ts",
+    "./rpc": "./rpc.ts"
+  }
+}

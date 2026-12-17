@@ -1,13 +1,9 @@
 packages:
-  # 应用
-  - 'apps/web'
   # 附属域
   - 'packages/annex/widgets'
   # 核心域
   - 'packages/core/deskbeauty'
   # 共享域
-  - 'packages/share/common'
-  - 'packages/share/ui'
   - 'packages/share/utils'
 
 catalog:
