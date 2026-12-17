@@ -1,4 +1,6 @@
 packages:
+  # 应用
+  - 'apps/web'
   # 附属域
   - 'packages/annex/widgets'
   # 核心域
@@ -15,3 +17,6 @@ catalog:
   vite: ^6.0.3
   '@vitejs/plugin-vue': ^5.2.1
   vue-tsc: ^2.1.10
+
+allowBuilds:
+  esbuild: true

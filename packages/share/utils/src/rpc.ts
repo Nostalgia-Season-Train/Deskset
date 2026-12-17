@@ -6,7 +6,7 @@ const RPC_TIMEOUT_MILLISECOND_NUM = 3000
 
 
 /* ==== RPC 模块错误 ==== */
-import { DesksetError } from '../types/error'
+import { DesksetError } from './error'
 
 class RPCIDAllocateError extends DesksetError {
   constructor() { super('Cannot allocate RPC ID') }
