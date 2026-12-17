@@ -1,14 +1,7 @@
 {
   "name": "deskset",
   "private": true,
-  "workspaces": [
-    "200-Vite",
-    "apps/*",
-    "packages/*"
-  ],
-  "overrides": {
-    "vue": "^3.5.13"
-  },
+  "packageManager": "pnpm@12.9.1",
   "engines": {
     "node": ">=25"
   }
