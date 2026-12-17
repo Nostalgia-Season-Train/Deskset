@@ -15,17 +15,30 @@
 子包是在 packages 目录下的文件夹，每个子包都有一个 `package.json` 配置文件，用于定义子包的元数据、依赖库和开发脚本。
 
 ```yaml
+# 基本信息
 name: @deskset/<子包名称>
 private: true
 type: module
+# 脚本
 scripts:
   build:    # 构建 = 审查 + 测试 + 编译
   lint:     # 审查
   test:     # 测试
   compile:  # 编译
+# 依赖项
+dependencies:
+devDependencies:
+peerDependencies:
 ```
 
+#### 子包的脚本配置 Scripts
+
 所有子包都要有自己的审查（Lint）、测试（Test）和编译（Compile）脚本，即便不存在实际脚本文件也要保留上述字段，构建时会依次执行这些脚本命令以确保代码质量和代码功能一切正常。
+
+#### 子包的依赖项配置 Dependencies
+
+按照依赖项类型（框架、开发工具、普通第三方库）和子包类型（packages 目录、cli 目录、apps 目录）确定依赖方式（dependencies、devDependencies、peerDependencies）。
+- [ ] 重写下文子包类型
 
 ### 子包的类型
 
