@@ -10,7 +10,6 @@
   "peerDependencies": {
     "vue": "catalog:"
   },
-  "exports": {
-    ".": "./index.ts"
-  }
+  "exports": "./index.ts",
+  "types": "./index.ts"
 }
