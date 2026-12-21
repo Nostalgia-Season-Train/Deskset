@@ -6,3 +6,5 @@ export type {
 export {
   WidgetManagerServer
 } from './application/manager'
+
+export { default as Desktop } from './presentation/Desktop.vue'

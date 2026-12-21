@@ -9,14 +9,6 @@ import App from './App.vue'
 // - [ ] 测试部件管理的功能
 const app = createApp(App).mount('#app')
 
-const WidgetChannel = new BroadcastChannel('Widget')
+import { Desktop } from '@deskset/deskbeauty'
 import { inlineWidgetclsMap } from '@deskset/widgets'
-import { WidgetManagerServer } from '@deskset/deskbeauty'
-
-// @ts-expect-error
-const widgetManagerServer =
-  new WidgetManagerServer(
-    WidgetChannel,
-    inlineWidgetclsMap,
-    app.$el
-  )
+const desktop = createApp(Desktop, { inlineWidgetclsMap }).mount(app.$el)

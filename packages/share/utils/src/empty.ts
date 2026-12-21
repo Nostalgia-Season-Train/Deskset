@@ -1,16 +1,16 @@
-/* ==== 是否非空（非 null 非 undefined） ==== */
-export function isEmpty(value: unknown): boolean {
+/* ==== 是否为空（null 或 undefined） ==== */
+export function isEmpty(value: unknown): value is null | undefined {
   return value === null || value === undefined
 }
 
 
-/* ==== 是否 null ==== */
-export function isNull(value: unknown): boolean {
+/* ==== 是否为 null ==== */
+export function isNull(value: unknown): value is null {
   return value === null
 }
 
 
-/* ==== 是否 undefined ==== */
-export function isUndefined(value: unknown): boolean {
+/* ==== 是否为 undefined ==== */
+export function isUndefined(value: unknown): value is undefined {
   return value === undefined
 }
