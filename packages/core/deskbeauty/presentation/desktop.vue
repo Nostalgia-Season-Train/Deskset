@@ -27,9 +27,19 @@ onUnmounted(() => {
 
 
 <template>
-  <div ref="desktopRef"></div>
+  <div ref="desktopRef" id="desktop"></div>
 </template>
 
 
 <style lang="less" scoped>
+html, body, #desktop {
+  width: 100vw;
+  height: 100vh;
+
+  overflow: hidden;  /* 隐藏溢出 */
+
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
 </style>

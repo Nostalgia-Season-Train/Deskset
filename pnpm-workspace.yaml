@@ -8,7 +8,8 @@ packages:
   # 共享域
   - 'packages/share/utils'
   # 资产
-  - 'resources/*'
+  - 'resources/fonts/*'
+  - 'resources/pictures/*'
 
 catalog:
   # 框架

@@ -223,6 +223,9 @@ importers:
       '@deskset/deskbeauty':
         specifier: workspace:*
         version: link:../../core/deskbeauty
+      '@deskset/resource-pexels':
+        specifier: workspace:*
+        version: link:../../../resources/pictures/Pexels
       vue:
         specifier: 'catalog:'
         version: 3.5.47(typescript@5.6.3)
@@ -246,6 +249,10 @@ importers:
         version: 3.5.47(typescript@5.6.3)
 
   packages/share/utils: {}
+
+  resources/fonts/MiSans: {}
+
+  resources/pictures/Pexels: {}
 
 packages:
 

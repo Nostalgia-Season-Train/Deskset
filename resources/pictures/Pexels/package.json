@@ -1,0 +1,8 @@
+{
+  "name": "@deskset/resource-pexels",
+  "private": true,
+  "license": "Pexels License",
+  "exports": "./index.ts",
+  "types": "./index.ts",
+  "sideEffects": true
+}

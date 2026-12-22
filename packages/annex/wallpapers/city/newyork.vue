@@ -1,14 +1,14 @@
 <script lang="ts" setup>
-import wallpaperUrl from '../../../../resources/pictures/Bird\'s Eye View of City During Dawn.jpg'
+import { newyork } from '@deskset/resource-pexels'
 </script>
 
 
 <template>
-  <img class="wallpaper" :src="wallpaperUrl" alt=""/>
+  <img class="wallpaper" :src="newyork"/>
 </template>
 
 
-<style scoped>
+<style lang="less" scoped>
 .wallpaper {
   display: block;
   max-width: none;

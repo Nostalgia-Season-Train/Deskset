@@ -1,5 +1,5 @@
 {
-  "name": "misans",
+  "name": "@deskset/resource-misans",
   "private": true,
   "license": "MiSans字体知识产权许可协议",
   "exports": "./index.css",

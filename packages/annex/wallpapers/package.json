@@ -5,7 +5,8 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@deskset/deskbeauty": "workspace:*"
+    "@deskset/deskbeauty": "workspace:*",
+    "@deskset/resource-pexels": "workspace:*"
   },
   "peerDependencies": {
     "vue": "catalog:"
