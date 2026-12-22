@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@deskset/deskbeauty": "workspace:*",
+    "@deskset/wallpapers": "workspace:*",
     "@deskset/widgets": "workspace:*",
     "vue": "catalog:"
   },

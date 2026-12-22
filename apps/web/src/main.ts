@@ -11,4 +11,8 @@ const app = createApp(App).mount('#app')
 
 import { Desktop } from '@deskset/deskbeauty'
 import { inlineWidgetclsMap } from '@deskset/widgets'
-const desktop = createApp(Desktop, { inlineWidgetclsMap }).mount(app.$el)
+import { inlineWallpaperclsMap } from '@deskset/wallpapers'
+const desktop = createApp(Desktop, {
+  inlineWidgetclsMap,
+  inlineWallpaperclsMap
+}).mount(app.$el)

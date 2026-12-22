@@ -2,7 +2,7 @@ packages:
   # 应用
   - 'apps/web'
   # 附属域
-  - 'packages/annex/widgets'
+  - 'packages/annex/*'
   # 核心域
   - 'packages/core/deskbeauty'
   # 共享域

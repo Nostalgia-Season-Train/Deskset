@@ -2,6 +2,9 @@ export type {
   Widgetcls,
   Widget
 } from './domain/widget'
+export type {
+  Wallpapercls
+} from './domain/wallpaper'
 
 export {
   WidgetManagerServer

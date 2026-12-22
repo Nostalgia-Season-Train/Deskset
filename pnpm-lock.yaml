@@ -192,6 +192,9 @@ importers:
       '@deskset/deskbeauty':
         specifier: workspace:*
         version: link:../../packages/core/deskbeauty
+      '@deskset/wallpapers':
+        specifier: workspace:*
+        version: link:../../packages/annex/wallpapers
       '@deskset/widgets':
         specifier: workspace:*
         version: link:../../packages/annex/widgets
@@ -214,6 +217,15 @@ importers:
       vue-tsc:
         specifier: 'catalog:'
         version: 2.2.12(typescript@5.6.3)
+
+  packages/annex/wallpapers:
+    dependencies:
+      '@deskset/deskbeauty':
+        specifier: workspace:*
+        version: link:../../core/deskbeauty
+      vue:
+        specifier: 'catalog:'
+        version: 3.5.47(typescript@5.6.3)
 
   packages/annex/widgets:
     dependencies:
