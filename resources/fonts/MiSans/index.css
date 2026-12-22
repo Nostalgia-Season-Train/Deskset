@@ -1,0 +1,7 @@
+/* font-family 统一使用 MiSans 家族名 */
+@font-face {
+  font-family: 'MiSans';
+  src: url('./MiSans-VF.ttf') format('truetype');  /* format('truetype') 加快解析 */
+  font-weight: 150 700;  /* 指定字重变化范围 150 ~ 700 */
+  font-style: normal;
+}
